@@ -1,0 +1,9 @@
+{
+  "name": "mein-alkathab",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "questions": "node -e \"const q=require('./data/load');require('fs').writeFileSync('js/questions.js','window.MK_QUESTIONS='+JSON.stringify(q)+';\\n')\""
+  }
+}
